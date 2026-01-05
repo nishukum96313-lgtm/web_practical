@@ -1,0 +1,8 @@
+Q20: Initialize a Git repository, commit changes, and push to GitHub; Deploy a personal portfolio site
+Nishu Kumar | ERP ID: 10903
+git init
+git add .
+git commit -m 'First commit'
+git branch -M main
+git remote add origin https://github.com/username/repo.git
+git push -u origin main
